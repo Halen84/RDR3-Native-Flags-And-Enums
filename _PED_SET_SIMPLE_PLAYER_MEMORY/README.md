@@ -4,7 +4,7 @@
 | PED::\_PED\_SET\_SIMPLE\_PLAYER\_MEMORY | 0xC494C76A34266E82 |
 ## Enum
 ```cpp
-enum _0x6ED55512
+enum CSimplePlayerMemoryMeta__Type
 {
 	PutOnDisguise = 0,
 	EnteredScenario = 1,
@@ -33,7 +33,7 @@ enum _0x6ED55512
 	_0x7BFEBAE8 = 24,
 	_0xA433BBD5 = 25,
 	TriggeredInteractionSpeech = 26,
-	_0x4FC392A2 = 27,
-	_0x5A2F5822 = 28,
+	TriggeredFullBodyEmote = 27,
+	TriggeredUpperBodyEmote = 28,
 };
 ```

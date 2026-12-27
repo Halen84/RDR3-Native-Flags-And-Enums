@@ -39,6 +39,6 @@ enum eScriptedAnimFlags
 	AF_BLENDOUT_WRT_LAST_FRAME = (1 << 29),
 	AF_DISABLE_PHYSICAL_ACTIVATION = (1 << 30),
 	AF_DISABLE_RELEASE_EVENTS = (1 << 31),
-	//AF_0x70F38514 = 32, // ?
+	//AF_INIT_AS_BLEND = 32, // ?
 };
 ```

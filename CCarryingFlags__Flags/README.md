@@ -18,7 +18,7 @@ enum CCarryingFlags__Flags
 	CanBeAttackedByAIWhenPerformingACarryAction = 8,
 	CanCarryAnything = 9,
 	MapBlipEnabled = 10,
-	_0x7C937666 = 11,
+	CanBeCarriedByRiderOnMount = 11,
 	CanBeCarriedByHumanAI = 12,
 	CanBeTargetedWhenCarriableOrTransitioningToCarriable = 13,
 	CanBePlacedOnMount = 14,
@@ -33,7 +33,7 @@ enum CCarryingFlags__Flags
 	ForceAllowWarpToSafeGroundLocation = 23,
 	_0xE1BE8944 = 24,
 	IgnoreScorchedConditions = 25,
-	_0x613B2BA8 = 26, // CARRYING_FLAG_PICKUPS_IGNORE_HEIGHT_RESTRICTIONS
+	PickupFromGroundIgnoreHeightRestrictions = 26, // CARRYING_FLAG_PICKUPS_IGNORE_HEIGHT_RESTRICTIONS
 	CleanUpWhenNotCarried = 27,
 	_0xBDBF542C = 28,
 	BlockKnockOffPedVariationsFromCarriableInteractions = 29,
@@ -43,7 +43,7 @@ enum CCarryingFlags__Flags
 	_0x3067588E = 33,
 	DisableCarriableInteractionsOnThisMount = 34,
 	ForceFallbackActions = 35,
-	_0xE492F85C = 36,
+	ForceFallbackMountActions = 36,
 	ForceHidePromptGroup = 37,
 	_0xAAB56B7E = 38,
 	_0x44731D1E = 39,

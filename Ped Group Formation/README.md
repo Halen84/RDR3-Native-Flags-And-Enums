@@ -5,7 +5,7 @@
 | PED::\_GET\_GROUP\_FORMATION | 0x13A1B061007C906B |
 ## Enum
 ```cpp
-enum _0x97E05F75
+enum CPedFormationTypes__Name
 {
 	FORMATION_LOOSE = 0,
 	FORMATION_SURROUND_FACING_INWARDS = 1,

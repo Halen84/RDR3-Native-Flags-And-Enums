@@ -11,7 +11,7 @@ enum eUIStickyFeedChannel
 	kStickyFeedChannel_Warning = 2,
 	kStickyFeedChannel_WarningSideMenu = 3,
 	kStickyFeedChannel_Toast = 4,
-	kStickyFeedChannel_0xD6C6B7A5 = 5,
+	kStickyFeedChannel_Warning_PC = 5,
 	kStickyFeedChannel_Count = 6,
 };
 ```

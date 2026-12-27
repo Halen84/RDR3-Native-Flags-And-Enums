@@ -4,9 +4,9 @@
 | PED::\_GET_PED_HAS_INTERACTED_WITH_PLAYER | 0x947E43F544B6AB34 |
 ## Enum
 ```cpp
-enum _0x62A8CB86
+enum CSimplePerPlayerMemoryMeta__Type
 {
-	_0x8D163385 = 0,
+	SawPlayerPutOnDisguise = 0,
 	BlockedByPlayer = 1,
 	NearlyShotByPlayer = 2,
 	_0x23F2657A = 3,
@@ -28,7 +28,7 @@ enum _0x62A8CB86
 	SawPlayerActingSuspicious = 19,
 	RespondedToRangedGreet = 20,
 	IncrementedDisputeCounter = 21,
-	_0xE95F6EE1 = 22,
+	BlockNegativePromptByPlayer = 22,
 	AllowDefusePostDispute = 23,
 	_0x4C3C3C46 = 24,
 	ChallengeThreatened = 25,
@@ -44,7 +44,7 @@ enum _0x62A8CB86
 	ReactedToFollowing = 35,
 	DisputedWithPlayer = 36,
 	IgnoredPlayerInsult = 37,
-	_0xBB474B89 = 38,
+	SawPlayerOnRooftop = 38,
 	RejectedGreet = 39,
 	_0x145DEFF6 = 40,
 	InformedPlayerAboutWarningZone = 41,
@@ -56,7 +56,7 @@ enum _0x62A8CB86
 	KnockedOffMount = 47,
 	DisputeEnded = 48,
 	InteractionEnded = 49,
-	_0x2971ADD7 = 50,
+	BlockInteractionTriggersByPlayer = 50,
 	_0x066D1307 = 51,
 	InvolvedInGroupGreet = 52,
 	GreetedPlayer = 53,
