@@ -4,6 +4,7 @@
 | PED::SET\_GROUP\_FORMATION   | 0xCE2F5FC3AF7E8C1E |
 | PED::\_GET\_GROUP\_FORMATION | 0x13A1B061007C906B |
 ## Enum
+- Note: Only 0 - 3 are the same for these natives. They accept 0 - 10, but 4 - 10 are converted to other internal types, so the names below **do not apply** to those values.
 ```cpp
 enum CPedFormationTypes__Name
 {

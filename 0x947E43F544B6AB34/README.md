@@ -1,7 +1,8 @@
 ## Natives that use this enum
-| Name                                      | Hash               |
-|-------------------------------------------|--------------------|
-| PED::\_GET_PED_HAS_INTERACTED_WITH_PLAYER | 0x947E43F544B6AB34 |
+| Name                                         | Hash               |
+|----------------------------------------------|--------------------|
+| PED::\_GET_PED_HAS_INTERACTED_WITH_PLAYER    | 0x947E43F544B6AB34 |
+| PED::\_PED\_SET\_SIMPLE\_PER\_PLAYER\_MEMORY | 0x15F4732C357B1D6D |
 ## Enum
 ```cpp
 enum CSimplePerPlayerMemoryMeta__Type

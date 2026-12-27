@@ -1,7 +1,8 @@
 ## Natives that use this enum
-| Name                                    | Hash               |
-|-----------------------------------------|--------------------|
-| PED::\_PED\_SET\_SIMPLE\_PLAYER\_MEMORY | 0xC494C76A34266E82 |
+| Name                                                  | Hash               |
+|-------------------------------------------------------|--------------------|
+| PED::\_PED\_SET\_SIMPLE\_PLAYER\_MEMORY               | 0xC494C76A34266E82 |
+| PED::\_GET\_PED\_HAS\_SIMPLE\_PLAYER\_MEMORY\_CHANGED | 0xC3995D396F1D97B6 |
 ## Enum
 ```cpp
 enum CSimplePlayerMemoryMeta__Type
