@@ -1,15 +1,5 @@
-## Natives that use this enum
-| Name                                         | Hash               |
-|----------------------------------------------|--------------------|
-| VEHICLE::SET_VEHICLE_DOOR_CONTROL            | 0xD57F10EBBA814ECF |
-| VEHICLE::SET_VEHICLE_DOOR_LATCHED            | 0x06F8A202EB312A3C |
-| VEHICLE::SET_VEHICLE_DOOR_OPEN               | 0x550CE392A4672412 |
-| VEHICLE::SET_VEHICLE_DOOR_SHUT               | 0x6A3C24B91FD0EA09 |
-| VEHICLE::SET_VEHICLE_DOOR_BROKEN             | 0x9666CF20A1C6D780 |
-| VEHICLE::SET_DOOR_ALLOWED_TO_BE_BROKEN_OFF   | 0x081FB9D6422F804C |
-| VEHICLE::IS_VEHICLE_DOOR_FULLY_OPEN          | 0x7AE191143C7A9107 |
-| VEHICLE::SET_VEHICLE_INDIVIDUAL_DOORS_LOCKED | 0xA9F1D75195CC40F6 |
 ## Enum
+- Note: This enum is only used inside the game. The vehicle door natives take a [Vehicle Door Index](../Vehicle%20Door%20Index) instead.
 ```cpp
 enum eDoorId
 {

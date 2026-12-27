@@ -1,9 +1,5 @@
-## Natives that use this enum
-| Name                              | Hash               |
-|-----------------------------------|--------------------|
-| VEHICLE::REMOVE_VEHICLE_WINDOW    | 0x745F15A215F2DDF1 |
-| VEHICLE::IS_VEHICLE_WINDOW_INTACT | 0x0E7910A63E05B12C |
 ## Enum
+- Note: This enum is only used inside the game. The vehicle window natives take a [Vehicle Window Index](../Vehicle%20Window%20Index) instead.
 ```cpp
 enum eWindowId
 {
