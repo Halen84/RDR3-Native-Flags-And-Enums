@@ -26,7 +26,7 @@ enum naSpeechEventType
 	naSET_Weapon_Fired_Animal = 16,
 	naSET_Weapon_Fired_Bird = 17,
 	naSET_Weapon_Fired_Human = 18,
-	naSET_0x960E8A06 = 19,
+	naSET_Weapon_Fired_Randomly = 19,
 	naSET_Player_Targeting = 20,
 	naSET_Player_Idle = 21,
 	naSET_Player_Too_Far_Away = 22,

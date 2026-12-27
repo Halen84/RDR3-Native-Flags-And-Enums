@@ -31,7 +31,7 @@ enum PedFilterFlags
 	PFF_Guards = 1048576,
 	PFF_Beha_Scavenger = 2097152,
 	PFF_Alligators = 4194304,
-	PFF_0xE85D9A3A = 8388608,
+	PFF_OnHorsePeds = 8388608,
 	PFF_WildMediumAndLargeAnimals = PFF_WildMediumAnimals | PFF_WildLargeAnimals,
 	PFF_WildAnimals = PFF_WildSmallAnimals | PFF_WildMediumAndLargeAnimals,
 	PFF_GroundAnimals = PFF_WildAnimals | PFF_DomesticatedAnimals,

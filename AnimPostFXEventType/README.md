@@ -2,6 +2,7 @@
 | Name                                                       | Hash               |
 |------------------------------------------------------------|--------------------|
 | GRAPHICS::ANIMPOSTFX\_HAS\_EVENT\_TRIGGERED\_BY\_STACKHASH | 0x9AB192A9EF980EED |
+| GRAPHICS::\_ANIMPOSTFX\_HAS\_EVENT\_TRIGGERED              | 0xFBF161FCFEC8589E |
 ## Enum
 ```cpp
 enum AnimPostFXEventType

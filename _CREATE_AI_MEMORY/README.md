@@ -4,7 +4,7 @@
 | MISC::\_CREATE\_AI\_MEMORY | 0x88BC5F4AEF77FC4E |
 ## Enum
 ```cpp
-enum _0x6449EEE7
+enum CAIMemoryVerbMeta__Type
 {
 	AIMEM_UNKNOWN = 0,
 	AIMEM_Abandon = 1,
