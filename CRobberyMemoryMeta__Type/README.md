@@ -1,0 +1,62 @@
+## Natives that use this enum
+| Name                                           | Hash               |
+|------------------------------------------------|--------------------|
+| PED::\_GET\_PED\_HAS\_ROBBERY\_MEMORY          | 0x32417CB860A3BDC4 |
+| PED::\_GET\_PED\_HAS\_ROBBERY\_MEMORY\_CHANGED | 0xF7327ACC7A89AEF1 |
+## Enum
+```cpp
+enum CRobberyMemoryMeta__Type
+{
+	AttemptedToTriggerOfferItem = 0,
+	RobbedOfAnItem = 1,
+	PlayerAcceptedOrRejectedRobberyOffer = 2,
+	FailedOfferItem = 3,
+	_0x4758BF60 = 4,
+	MeleeHit = 5,
+	ReceivedStopMountOrVehicleRequest = 6,
+	RejectedRobberyAttemptButKeepRobPromptsActive = 7,
+	FledFromRobbery = 8,
+	TriggeredMightFleeSilentGesture = 9,
+	ShouldOfferItemDueToReRobbery = 10,
+	RobberyEnded = 11,
+	TriggeredPlayerHurryDialogue = 12,
+	ReceivedWitnessCallOut = 13,
+	ShouldOfferItemImmediately = 14,
+	TriggeredInitialGrapple = 15,
+	ReceivedRideRequest = 16,
+	DismountingDueToStolenVehicle = 17,
+	ReceivedStealRideRequest = 18,
+	TriggeredShotgunnerThreatenDialogue = 19,
+	RobberyDefused = 20,
+	TriggeredCalloutTimeoutGesture = 21,
+	WitnessIgnoredCriminal = 22,
+	DisplayCalloutPrompts = 23,
+	GreetedDuringStopVehicleInteraction = 24,
+	BlockGreetDuringStopVehicleInteraction = 25,
+	ReceivedRobberyAttempt = 26,
+	AcceptedRideRequest = 27,
+	HideActiveCalloutPromptsWithinCalloutInteraction = 28,
+	AttemptedToForgiveCriminal = 29,
+	RideJacked = 30,
+	GivenUpRide = 31,
+	WasKnockedOut = 32,
+	AmbientTaxiDriverReactedToPlayerAiming = 33,
+	RejectedCalloutRequest = 34,
+	TriggeredCalloutApproach = 35,
+	WitnessIntimidationAttempted = 36,
+	RejecetedStealRideAttempt = 37,
+	FledFromWitnessIntimidation = 38,
+	FledFromStealRide = 39,
+	WitnessSuccessfullyIntimidated = 40,
+	SaidInsultInAmbientTaxi = 41,
+	AmbientTaxiDriverReactedToPlayerInsulting = 42,
+	TriggeredPlayerEnterRideThankYou = 43,
+	FailedRobberyAttempt = 44,
+	FledFromJacking = 45,
+	GaveAmbientTaxiRide = 46,
+	DismissedFromCalloutInteraction = 47,
+	WitnessInteractionEnded = 48,
+	HorseRiderJacked = 49,
+	JackerDefeated = 50,
+};
+```

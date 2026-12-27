@@ -1,0 +1,37 @@
+## Natives that use this enum
+| Name                                     | Hash               |
+|------------------------------------------|--------------------|
+| MISC::\_GET\_EASING\_CURVE\_VALUE        | 0xEF50E344A8F93784 |
+| CAMERA::\_REQUEST\_LETTER\_BOX\_OVERTIME | 0xE296208C273BD7F0 |
+## Enum
+```cpp
+enum rage__CurveLib__eEasingCurveType
+{
+	TYPE_LINEAR = 0,
+	TYPE_QUADRATIC_IN = 1,
+	TYPE_QUADRATIC_OUT = 2,
+	TYPE_QUADRATIC_INOUT = 3,
+	TYPE_CUBIC_IN = 4,
+	TYPE_CUBIC_OUT = 5,
+	TYPE_CUBIC_INOUT = 6,
+	TYPE_QUARTIC_IN = 7,
+	TYPE_QUARTIC_OUT = 8,
+	TYPE_QUARTIC_INOUT = 9,
+	TYPE_QUINTIC_IN = 10,
+	TYPE_QUINTIC_OUT = 11,
+	TYPE_QUINTIC_INOUT = 12,
+	TYPE_EXPONENTIAL_IN = 13,
+	TYPE_EXPONENTIAL_OUT = 14,
+	TYPE_EXPONENTIAL_INOUT = 15,
+	TYPE_SINE_IN = 16,
+	TYPE_SINE_OUT = 17,
+	TYPE_SINE_INOUT = 18,
+	TYPE_CIRCULAR_IN = 19,
+	TYPE_CIRCULAR_OUT = 20,
+	TYPE_CIRCULAR_INOUT = 21,
+	TYPE_BOUNCE_IN = 22,
+	TYPE_BOUNCE_OUT = 23,
+	TYPE_BOUNCE_INOUT = 24,
+	TYPE_CUSTOM = 25,
+};
+```
